@@ -1,0 +1,21 @@
+class ExploreLocators:
+    input_search_bar_ex = "//XCUIElementTypeImage[contains(@name , 'Search')]"
+    button_country = "//XCUIElementTypeImage[contains(@name , 'Search')]/following-sibling::XCUIElementTypeOther//XCUIElementTypeOther"
+    button_only_show_swing_pass_partners = "//XCUIElementTypeImage[@name = 'Only show Swing Pass partners']/following-sibling::XCUIElementTypeSwitch"
+    label_name_golf_course = "//XCUIElementTypeOther[contains(@name, '%s')]"
+    label_badge_promo = "//XCUIElementTypeOther[contains(@name, '%s')]/following-sibling::XCUIElementTypeOther//XCUIElementTypeImage"
+    input_search_text = "//XCUIElementTypeTextField"
+    list_recent_searches = "//XCUIElementTypeButton[contains(@name, '%s')]"
+    list_golf_searches = "//*[(@type = 'XCUIElementTypeImage' or @type = 'XCUIElementTypeOther') and  contains(@name, '%s')]"
+    button_driving_range_filter = "//XCUIElementTypeButton[contains(@name, 'driving range')]"
+    tab_driving_range = "//XCUIElementTypeImage[contains(@name, 'Driving range')]"
+    tab_virtual_golf = "//XCUIElementTypeImage[contains(@name, 'Virtual golf')]"
+    tab_tee_time = "//XCUIElementTypeImage[contains(@name, 'Golf course')]"
+    tab_event = "//XCUIElementTypeImage[contains(@name, 'Event')]"
+    tab_marketplace = "//XCUIElementTypeImage[contains(@name, 'Marketplace')]"
+    
+    button_show_only_swingpass_partners = "//XCUIElementTypeImage[@name='Only show Swing Pass partners']/following-sibling::XCUIElementTypeSwitch"
+    list_venue_by_km = "//XCUIElementTypeOther[contains(@name,'km')]"
+    badge_venue_swing_pass = "//XCUIElementTypeImage[@name='Swing Pass']"
+    button_connect_with_us = "//XCUIElementTypeButton[@name='Connect with us!']"
+    label_no_results       = ""  # TODO: Add XPath locator for empty state / "no results found" message

@@ -1,0 +1,5 @@
+reportPDF/
+__pycache__
+*.md
+my-eny
+.DS_Store

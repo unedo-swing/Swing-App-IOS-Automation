@@ -1,0 +1,11 @@
+class SelectPaymentMethodLocators:
+    title_select_payment_method = "//XCUIElementTypeOther[@name = 'Select payment method']"
+    button_arrow_back = "//XCUIElementTypeOther[@name = 'Select payment method']/following-sibling::XCUIElementTypeButton"
+    button_payment_method = "//XCUIElementTypeImage[@name='%s']"
+    button_add_credit_card = "//XCUIElementTypeButton[@name = 'Add credit card']"
+    input_cardholder_name = "//XCUIElementTypeStaticText[@name = 'Cardholder name']/following-sibling::XCUIElementTypeTextField[1]"
+    input_card_number = "//XCUIElementTypeStaticText[@name = 'Card number']/following-sibling::XCUIElementTypeOther[1]//XCUIElementTypeTextField"
+    input_expiry_date = "//XCUIElementTypeTextField[@name = 'MM / YY']"
+    input_cvv = "//XCUIElementTypeTextField[@name = '123']"
+    switch_set_primary_method_payment = "XCUIElementTypeOther"
+    button_save_credit_card = "//XCUIElementTypeButton[@name = 'Save credit card']"
